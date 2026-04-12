@@ -1,0 +1,75 @@
+/* 親要素：id「top」の装飾 */
+#top {
+  width: 800px;               /* 横幅を800pxに設定 */
+  background-color: #dcc9f4;  /* 背景色を設定 */
+  margin: 20px auto;          /* 上下に20px、左右をautoにして画面中央配置 */
+  text-align: center;         /* 中にあるp要素（インラインブロック）を中央揃えにする */
+}
+
+/* 子要素：class「top-child」の装飾 */
+.top-child {
+  width: 20%;                 /* 親要素に対して20%の幅 */
+  background-color: #ffd9df;  /* 背景色を設定 */
+  display: inline-block;      /* 3つのp要素を横並びにする */
+}
+/* 親要素：id「middle」の装飾 */
+#middle {
+  width: 800px;               /* 横幅 800px */
+  height: 800px;              /* 高さ 800px */
+  background-color: #ffd9df;  /* 背景色 #ffd9df */
+  margin: 20px auto;          /* 上下20px、左右autoで中央配置 */
+  position: relative;         /* 子要素の配置基準にするための設定 */
+}
+
+/* 子要素：共通の装飾（middle内のdivすべてに適用） */
+#middle-child01,
+#middle-child02,
+#middle-child03 {
+  width: 200px;               /* 横幅 200px */
+  height: 200px;              /* 高さ 200px */
+  background-color: #87ceeb;  /* 背景色 #87ceeb */
+  position: absolute;         /* 親要素を基準に絶対位置で配置 */
+}
+
+/* 子要素：個別の位置指定 */
+#middle-child01 {
+  top: 100px;                 /* 親の上から100px */
+  left: 100px;                /* 親の左から100px */
+}
+
+#middle-child02 {
+  top: 300px;                 /* 親の上から300px */
+  left: 300px;                /* 親の左から300px */
+}
+
+#middle-child03 {
+  top: 500px;                 /* 親の上から500px */
+  left: 500px;                /* 親の左から500px */
+}
+
+/* 親要素：id「bottom」の装飾 */
+#bottom {
+  width: 800px;               /* 横幅 800px */
+  height: 300px;              /* 高さ 300px */
+  background-color: #87ceeb;  /* 背景色 #87ceeb */
+  margin: 0 auto;             /* 画面中央に配置（上下余白なし） */
+}
+
+/* 子要素：共通の装飾 */
+#bottom-child01,
+#bottom-child02,
+#bottom-child03 {
+  width: 400px;               /* 横幅 400px */
+  height: 100px;              /* 高さ 100px */
+  background-color: #e5dcf0;  /* 背景色 #e5dcf0 */
+  position: relative;         /* 自分の本来の位置を基準に動かす設定 */
+}
+
+/* 子要素：個別の位置指定（本来の場所からずらす） */
+#bottom-child02 {
+  left: 200px;                /* 本来の場所から左方向に200pxずらす */
+}
+
+#bottom-child03 {
+  left: 400px;                /* 本来の場所から左方向に400pxずらす */
+}
