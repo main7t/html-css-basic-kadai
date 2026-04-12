@@ -1,0 +1,37 @@
+html {font-size:20px;
+}
+
+/*body全体のフォント*/
+body {
+    font-family:"Arial", "Meiryo", sans-serif ;
+    text-align: center;
+}
+/* h1の装飾 */
+h1 {
+  /* Googleフォントを適用、フォントサイズはルート(20px)の2倍 */
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 2rem; 
+  
+  /* 文字間を文字サイズの1.2倍に設定 */
+  letter-spacing: 1.2em;
+  
+  /* 影の設定（右2px、下2px、ぼかし3px、色はグレー） */
+  text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.3);
+  
+  /* 下の実線 */
+  border-bottom: 3px solid rgb(115, 115, 114);
+}
+
+/* スカイブルーのクラス（キーワードで指定） */
+.blue {
+  color: skyblue;
+}
+
+/* ピンクのクラス（rgbで指定） */
+.pink {
+  color: rgb(255, 192, 203);
+}
+
+#basic p {
+  font-weight: bold;
+}
